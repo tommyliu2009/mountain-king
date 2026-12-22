@@ -101,14 +101,14 @@ def build_index_html(data: dict) -> str:
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;800&family=Noto+Serif+TC:wght@700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"><\/script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){{dataLayer.push(arguments);}}
     gtag('js', new Date());
     gtag('config', '{GA_ID}');
-  <\/script>
-  <script type="application/ld+json">{json.dumps(json_ld, ensure_ascii=False)}<\/script>
+  </script>
+  <script type="application/ld+json">{json.dumps(json_ld, ensure_ascii=False)}</script>
 </head>
 <body>
   <header class="site-header">
@@ -269,7 +269,7 @@ def build_index_html(data: dict) -> str:
     </div>
   </div>
 
-  <script src="app.js"><\/script>
+  <script src="app.js"></script>
 </body>
 </html>
 """
