@@ -1,0 +1,7 @@
+# 山王（Mountain King）— 全台登山路線總覽
+
+- 網址：https://web11.subsidyking.tw/
+- 維護：仁禾管理顧問（tommyliu2009@gmail.com / LINE: https://line.me/ti/p/~tommyliu2009）
+- 內容：收錄全台 22 縣市共 402 條登山步道與百岳、小百岳名錄，含林業及自然保育署即時步道開放、部分封閉與暫停開放公告。
+- 結構化資料：https://web11.subsidyking.tw/data/trails.json
+- 更新頻率：每日自動同步政府開放資料。
