@@ -11,7 +11,7 @@ python3 build_site.py
 echo "[3/4] Committing and pushing to GitHub (never force push)..."
 git config user.name "tommyliu2009"
 git config user.email "tommyliu2009@users.noreply.github.com"
-git add fetch_trails.py build_site.py update.sh index.html styles.css app.js CNAME robots.txt sitemap.xml llms.txt data/trails.json
+git add fetch_trails.py build_site.py update.sh index.html styles.css app.js CNAME .nojekyll robots.txt sitemap.xml llms.txt data/trails.json
 if ! git diff --cached --quiet; then
   git commit -m "Update mountain-king trails data ($(date '+%Y-%m-%d %H:%M %Z'))"
   git push origin main

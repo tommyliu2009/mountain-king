@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 01:40:31 UTC+8",
+  "updated_at": "2026-12-23 01:41:10 UTC+8",
   "summary": {
     "total": 402,
     "counties_count": 22,
@@ -52,28 +52,28 @@
       "status": "ok",
       "count": 118,
       "notices_count": 36,
-      "fetched_at": "2026-12-23 01:40:31 UTC+8"
+      "fetched_at": "2026-12-23 01:41:10 UTC+8"
     },
     {
       "name": "交通部觀光署「觀光資料標準 V2.1 — 全台步道開放資料」",
       "url": "https://data.gov.tw/dataset/41653",
       "status": "ok",
       "count": 229,
-      "fetched_at": "2026-12-23 01:40:31 UTC+8"
+      "fetched_at": "2026-12-23 01:41:10 UTC+8"
     },
     {
       "name": "台灣百岳標準名錄（國土測繪中心測高）",
       "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
       "status": "ok",
       "count": 100,
-      "fetched_at": "2026-12-23 01:40:31 UTC+8"
+      "fetched_at": "2026-12-23 01:41:10 UTC+8"
     },
     {
       "name": "台灣小百岳名錄（教育部體育署認證編號）",
       "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%B0%8F%E7%99%BE%E5%B2%B3",
       "status": "ok",
       "count": 100,
-      "fetched_at": "2026-12-23 01:40:31 UTC+8"
+      "fetched_at": "2026-12-23 01:41:10 UTC+8"
     }
   ],
   "notices": [
